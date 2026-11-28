@@ -1,0 +1,8 @@
+{
+  "name": "AyurLife - Smart Ayurvedic Wellness",
+  "description": "A holistic digital platform for Ayurvedic Dosha assessment, personalized treatment plans, doctor consultations, and AI-powered symptom analysis.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
